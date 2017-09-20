@@ -1,5 +1,3 @@
-# pwSIMP
-
 pwSIMP is a small dip into gradient-based optimisation using the Solid Isotropic Material with Penalisation (SIMP) method. This approach is implemented in Python, with a basic Tkinter GUI and matlibplot visualisation.
 
 ## The SIMP method
