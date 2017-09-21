@@ -9,9 +9,13 @@ The SIMP method tackles this problem by scaling the Young's modulus (_E_o_) of e
 The total system strain energy can be determined by summing element strain energies, which, via their constitutive relations, are functions of individual element volume fractions. The system stiffness is optimised by calculating the sensitivity vector of the total system strain energy across each individual element volume fraction.
 
 ## Example
-An example of a centrally loaded membrane supported at each end is provided:
+An example of a centrally loaded membrane supported at each end:
 
 ![](https://github.com/peterjwilson/pwSIMP/blob/master/wiki/bridge_example.png)
+
+The optimisation of material distribution over the iterative procedure can be seen:
+
+![](https://github.com/peterjwilson/pwSIMP/blob/master/wiki/bridge_gif.gif)
 
 ## References
 1. Sigmund, O. (2001). A 99 line topology optimization code written in Matlab. Structural and multidisciplinary optimization, 21(2), 120-127.
